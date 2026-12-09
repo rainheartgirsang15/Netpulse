@@ -235,7 +235,7 @@ fun SettingsScreen(
                     )
                 }
                 Text(
-                    text = "Workflow CI/CD otomatis telah disiapkan di .github/workflows/release.yml. Setelah Anda melakukan Push ke GitHub melalui menu Pengaturan AI Studio, buat tag versi (misal v1.0.0) atau jalankan workflow secara manual di tab Actions untuk membuild APK dan menerbitkan GitHub Release secara otomatis.",
+                    text = "Workflow CI/CD otomatis telah disiapkan di .github/workflows/Build-apk.yml. Begitu Anda melakukan Push ke GitHub melalui menu AI Studio, tab Actions akan langsung mem-build APK dan menerbitkan GitHub Release secara otomatis.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
