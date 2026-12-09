@@ -1,0 +1,6 @@
+{
+  "name": "NetPulse",
+  "description": "Aplikasi pemantau IP dan URL server jaringan dengan notifikasi otomatis saat server down.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

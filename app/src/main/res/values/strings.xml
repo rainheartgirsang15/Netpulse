@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">NetPulse</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_discovery">Deteksi HP</string>
+    <string name="nav_alerts">Insiden</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="notification_channel_down_name">Peringatan Server Down</string>
+    <string name="notification_channel_down_desc">Notifikasi otomatis berprioritas tinggi saat IP atau URL server tidak dapat dijangkau.</string>
+    <string name="notification_channel_recovery_name">Pemulihan Server</string>
+    <string name="notification_channel_recovery_desc">Notifikasi saat server yang sebelumnya down kembali online.</string>
+    <string name="action_check_all">Cek Semua</string>
+    <string name="action_add_server">Tambah Server</string>
+    <string name="empty_servers_title">Belum Ada Server Dipantau</string>
+    <string name="empty_servers_subtitle">Tambahkan alamat IP, port TCP, atau URL endpoint aplikasi Anda untuk memantau status &amp; menerima notifikasi otomatis saat server down.</string>
+    <string name="empty_alerts_title">Semua Sistem Normal</string>
+    <string name="empty_alerts_subtitle">Belum ada insiden server down atau pemulihan yang tercatat.</string>
+    <string name="permission_banner_title">Aktifkan Notifikasi Otomatis</string>
+    <string name="permission_banner_desc">Izinkan notifikasi agar NetPulse dapat langsung memberi peringatan saat server down.</string>
+    <string name="permission_banner_cta">Izinkan</string>
+</resources>
